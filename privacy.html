@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YomeRo プライバシーポリシー / Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1b1f1d; --sub: #5b625e; --line: #d9ddd9; --accent: #1d5c4d; --bg: #fbfbf8; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #e9ece9; --sub: #a6aea9; --line: #3a403c; --accent: #7fc4b0; --bg: #161a18; } }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.8 -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 22px 80px; }
+  h1 { font-size: 1.6rem; line-height: 1.4; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 2.2em 0 .4em; padding-top: 1em; border-top: 1px solid var(--line); }
+  h3 { font-size: 1rem; margin: 1.4em 0 .2em; }
+  p, li { margin: .4em 0; }
+  ul { padding-left: 1.3em; }
+  .meta { color: var(--sub); font-size: .9rem; }
+  a { color: var(--accent); }
+  .lang { margin-top: 3.5em; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; margin: .6em 0; }
+  th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+  th { font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+<h1>YomeRo プライバシーポリシー</h1>
+<p class="meta">制定日：2026年11月27日　運営者：YomeRo 開発者　連絡先：<a href="mailto:clapper_swerve8e@icloud.com">clapper_swerve8e@icloud.com</a><br><a href="#en">English version below</a></p>
+
+<p>YomeRo（以下「本アプリ」）は、英語の論文を最後まで読み切るためのiPhone・iPad用アプリです。本アプリは、あなたの論文・訳・メモなどを開発者のサーバーに送ったり、集めたりしません。このページでは、本アプリがどの情報をどこに置き、どこへ送ることがあるかを説明します。</p>
+
+<h2>1. 開発者が集める情報</h2>
+<p>ありません。本アプリには、アカウント登録、広告、利用状況の分析（アナリティクス）、トラッキングの仕組みは入っていません。開発者が運営するサーバーもありません。</p>
+
+<h2>2. あなたの端末に保存される情報</h2>
+<p>次の情報は、あなたの端末の中（本アプリの保存領域）に保存されます。</p>
+<ul>
+  <li>取り込んだ論文・記事の本文、図・表の画像、読み込んだPDF</li>
+  <li>訳文、読んだ位置、既読・重要マーク、単語帳、メモ（節・段落・チャンクのまとめ、気づいたこと）、AIへの質問と回答の記録</li>
+  <li>読書の記録（日ごとの読んだ文の数、集中した時間など）と、本アプリの設定</li>
+  <li>AIサービスのAPIキー（端末のキーチェーンにだけ保存され、iCloudのバックアップにも含まれません）</li>
+</ul>
+<p>これらは、アプリ内の削除操作や、本アプリの削除で消すことができます。</p>
+
+<h2>3. 外部へ送られることがある情報</h2>
+<p>本アプリが端末の外と通信するのは、次の場合だけです。</p>
+
+<h3>3-1. iCloud同期（初期設定はオフ）</h3>
+<p>設定で「iCloudで同期」をオンにしたときだけ、上記2の情報（APIキーを除く）が、あなた自身のiCloudの非公開領域（Appleが提供するCloudKitのプライベートデータベース）に保存され、同じApple IDの端末どうしで同期されます。開発者はこのデータを読むことができません。iCloud上のデータは、同期をオフにしたうえで、端末の「設定 › Apple ID › iCloud › ストレージを管理」から削除できます。iCloudの取り扱いには<a href="https://www.apple.com/jp/legal/privacy/">Appleのプライバシーポリシー</a>が適用されます。</p>
+
+<h3>3-2. AIへの質問（使う場合のみ）</h3>
+<p>「質問 › クラウドAI」を使うと、読んでいる論文・記事の本文（英語）と、あなたが入力した質問が、あなたが選んだAIサービスに、あなた自身のAPIキーで送られます。送り先は次のいずれかです。</p>
+<table>
+  <tr><th>サービス</th><th>運営</th></tr>
+  <tr><td>Claude</td><td>Anthropic</td></tr>
+  <tr><td>ChatGPT</td><td>OpenAI</td></tr>
+  <tr><td>Gemini</td><td>Google</td></tr>
+  <tr><td>OpenRouter</td><td>OpenRouter（選んだモデルの提供元へ中継されます）</td></tr>
+</table>
+<p>送られた内容の扱い（保存期間、学習への利用など）は、各サービスの利用規約とプライバシーポリシーに従います。開発者は、送信内容や回答を受け取りません。利用料金は各サービスからあなたに直接請求されます。</p>
+<p>「端末内（無料）」のAIと翻訳は、Appleの端末内機能を使い、本文を外部へ送りません（初回に言語データのダウンロードを求められることがあります）。</p>
+
+<h3>3-3. 論文・記事の取り込み</h3>
+<p>Safariの共有メニューから取り込むとき、本アプリは、あなたが開いているページと同じサイトから、表や図の画像、論文の構造化データ（XMLなど）を追加で読み込むことがあります。これは通常のWebページの閲覧と同じ通信で、開発者を経由しません。PDFの読み込みは端末の中だけで行います。</p>
+
+<h3>3-4. 共有と書き出し</h3>
+<p>あなたが共有シートや書き出し（文献管理アプリ、Obsidian・Notion、Slackなど）を選んだときだけ、選んだ内容が、選んだアプリやサービスに渡ります。</p>
+
+<h2>4. スクリーンタイム（集中タイマー）</h2>
+<p>集中タイマーの間にほかのアプリを止める機能を使う場合、本アプリはAppleのスクリーンタイムの仕組み（Family Controls）を使います。止めるアプリは、内容が分からない識別子としてだけ扱われ、本アプリも開発者も、あなたがどのアプリを選んだかを知ることはできません。この情報が端末の外へ送られることもありません。</p>
+
+<h2>5. 通知</h2>
+<p>読書のリマインダーや集中タイマーの通知は、端末の中だけで作られる通知です。通知のための情報を外部へ送ることはありません。</p>
+
+<h2>6. お子さまの利用</h2>
+<p>本アプリは、13歳未満のお子さまを対象としていません。</p>
+
+<h2>7. このポリシーの変更</h2>
+<p>機能の追加などに合わせて、このポリシーを変更することがあります。変更したときは、このページの制定日・改定日を更新します。</p>
+
+<h2>8. お問い合わせ</h2>
+<p>このポリシーや、本アプリでの情報の扱いについてのお問い合わせは、<a href="mailto:clapper_swerve8e@icloud.com">clapper_swerve8e@icloud.com</a> までご連絡ください。</p>
+
+<section class="lang" id="en">
+<h1>YomeRo Privacy Policy</h1>
+<p class="meta">Effective: November 27, 2026 · Operator: the YomeRo developer · Contact: <a href="mailto:clapper_swerve8e@icloud.com">clapper_swerve8e@icloud.com</a></p>
+
+<p>YomeRo is an iPhone and iPad app that helps you read English research papers all the way through. It does not collect your papers, translations or notes on any server run by the developer. This page explains what the app keeps, where, and what it may send.</p>
+
+<h2>1. Information the developer collects</h2>
+<p>None. The app has no accounts, no ads, no analytics and no tracking, and the developer runs no server for it.</p>
+
+<h2>2. Information stored on your device</h2>
+<ul>
+  <li>The text of papers and articles you import, figure and table images, and imported PDFs</li>
+  <li>Translations, reading position, read and starred marks, your word list, your notes (summaries and things you noticed), and your saved AI questions and answers</li>
+  <li>Your reading record (sentences read per day, focus minutes) and app settings</li>
+  <li>API keys for AI services, kept only in the device Keychain and excluded from iCloud backups</li>
+</ul>
+<p>You can delete this information in the app or by deleting the app.</p>
+
+<h2>3. Information that may leave your device</h2>
+<h3>3.1 iCloud sync (off by default)</h3>
+<p>Only if you turn on “Sync with iCloud”, the information in section 2 (except API keys) is stored in your own private iCloud database (Apple CloudKit) and synced between devices signed in to the same Apple ID. The developer cannot read it. You can delete it in Settings › Apple ID › iCloud › Manage Storage after turning sync off. <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a> applies to iCloud.</p>
+<h3>3.2 Asking an AI (only if you use it)</h3>
+<p>When you use “Ask › Cloud AI”, the text of the paper you are reading and your question are sent with your own API key to the service you choose: Anthropic (Claude), OpenAI (ChatGPT), Google (Gemini) or OpenRouter (which forwards to the model’s provider). Their terms and privacy policies govern that data. The developer does not receive your questions or answers. Usage fees are billed to you by the service.</p>
+<p>On-device AI and translation use Apple’s on-device features and do not send the text anywhere (language data may be downloaded the first time).</p>
+<h3>3.3 Importing papers and articles</h3>
+<p>When you import from Safari’s share menu, the app may load tables, figure images and structured article data (such as XML) from the same site you are viewing, as an ordinary web request that does not pass through the developer. PDF import happens entirely on your device.</p>
+<h3>3.4 Sharing and exporting</h3>
+<p>Content is passed to another app or service only when you choose to share or export it (reference managers, Obsidian, Notion, Slack, etc.).</p>
+
+<h2>4. Screen Time (focus timer)</h2>
+<p>If you use the option to block other apps during the focus timer, the app uses Apple’s Screen Time framework (Family Controls). The apps you choose are handled only as opaque tokens; neither the app nor the developer can see which apps they are, and nothing about them leaves your device.</p>
+
+<h2>5. Notifications</h2>
+<p>Reading reminders and focus-timer alerts are local notifications created on your device.</p>
+
+<h2>6. Children</h2>
+<p>The app is not directed to children under 13.</p>
+
+<h2>7. Changes</h2>
+<p>This policy may change as features are added; the effective date above will be updated.</p>
+
+<h2>8. Contact</h2>
+<p>Questions about this policy: <a href="mailto:clapper_swerve8e@icloud.com">clapper_swerve8e@icloud.com</a></p>
+</section>
+</main>
+</body>
+</html>
